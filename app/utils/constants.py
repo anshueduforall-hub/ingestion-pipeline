@@ -1,0 +1,6 @@
+MAX_PAGES = 50
+MAX_FILE_MB = 20
+DEFAULT_CHUNK_TOKEN_LIMIT = 512
+DEFAULT_CHUNK_OVERLAP = 64
+PROXIMITY_Y_THRESHOLD = 20.0
+DIAGRAM_LABELS = {"Figure", "Diagram", "Graph", "Chart", "Illustration", "Photo"}
